@@ -16,7 +16,7 @@ const navbar = () => {
   const [menuOpen, setMenuopen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50  md:py-1.75 bg-[rgba(45,74,45,0.9)] backdrop-blur-[10px] border-b border-transparent transition-all duration-300">
+    <nav className="fixed top-0 left-0 right-0 z-50  md:py-1.75 bg-[#2F3E1F] backdrop-blur-[10px] border-b border-transparent transition-all duration-300">
       <div className="flex  items-center justify-between  px-5 md:px-30 max-w-full mx-auto ">
         {/* Logo */}
 

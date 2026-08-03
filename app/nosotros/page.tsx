@@ -3,6 +3,14 @@ import NosotrosTitle from "@/components/nosotrosTitle";
 import NosotrosDescrp from "@/components/nosotrosDescrp";
 import CadenaImagen from "@/components/cadenaImagen";
 
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Nosotros",
+
+  description: "",
+};
+
 const page = () => {
   const cadenaDeMando = [
     {
@@ -16,8 +24,8 @@ const page = () => {
       img: "/image/defensa.jpg",
       title: "",
       name: "Enrique Rodríguez Burchard",
-      position: "Secretario de Estado en el Despacho de Defensa Nacional",
-      position1: "",
+      position: "Secretario de Estado",
+      position1: "Despacho de Defensa Nacional",
     },
     {
       img: "/image/jemc.jpg",
@@ -56,10 +64,10 @@ const page = () => {
       <div className="  flex items-center justify-center">
         <Image
           src="/image/logodir.png"
-          alt="Logo FFAA TV"
-          width={700}
-          height={700}
-          className="object-cover md:w-[600px] md:h-[600px] w-[300px] h-[300px]  "
+          alt="Direccion Telecomunicaciones"
+          width={500}
+          height={500}
+          className="object-cover md:w-125 md:h-125 w-75 h-75"
         />
       </div>
       <div className="flex flex-col gap-6 px-5 pb-6">
@@ -68,60 +76,50 @@ const page = () => {
 Fuerzas Armadas de Honduras, encargada de gestionar el canal de televisión de la
 institución militar."
         />
-        <div className="flex items-center justify-center">
+        <div className="flex items-center justify-center md:mt-15 mt-10">
           <Image
             src="/image/logoNegro.png"
-            alt="Equipo FFAA TV"
+            alt="Canal FFAA TV"
             width={700}
             height={700}
             className="object-cover md:w-[350px] md:h-[350px] w-[220px] h-[220px]  "
           ></Image>
         </div>
-        <NosotrosDescrp
-          text="FFAA TV inició operaciones el 26 de noviembre de 2015, consolidándose
+        <div className="mb-5">
+          <NosotrosDescrp
+            text="FFAA TV inició operaciones el 26 de noviembre de 2015, consolidándose
           como el canal oficial de las Fuerzas Armadas de Honduras, orientado a
           brindar una programación informativa, educativa y cultural “Al
           Servicio del Pueblo”."
-        />
+          />
+        </div>
       </div>
       <div className="relative w-full h-3">
         <Image
           src="/image/bardiv.png"
-          alt="Equipo FFAA TV"
+          alt="Barra de División"
           fill
           className="object-cover"
         />
       </div>
       <div className="flex flex-col gap-6 px-5 pb-6">
         {textos.map((item, index) => (
-          <div key={index}>
+          <div key={index} className="mt-5">
             <NosotrosTitle text={item.text1} />
             <NosotrosDescrp text={item.text2} />
           </div>
         ))}
       </div>
-      {/* <div className="flex flex-col gap-6 px-5 pb-6">
-
-        <NosotrosTitle text="MISIÓN" />
-        <NosotrosDescrp text="Informar, educar y servir a Honduras como el canal oficial de las Fuerzas Armadas, generando contenidos de valor que fortalezcan la comunicación institucional, la identidad nacional y el vínculo con la ciudadanía." />
-
-        <NosotrosTitle text="VISIÓN" />
-        <NosotrosDescrp text="Ser referente de la televisión pública en Honduras, con una programación variada que informe y entretenga, destacándose por su credibilidad, cercanía y aporte al desarrollo del país." />
-
-        <NosotrosTitle text="VALORES" />
-        <NosotrosDescrp text="Compromiso | Credibilidad | Servicio" />
-      </div> */}
       <div className="relative w-full h-3">
         <Image
           src="/image/bardiv.png"
-          alt="Equipo FFAA TV"
+          alt="Barra de División"
           fill
           className="object-cover"
         />
       </div>
       <div className="flex flex-col gap-10 px-5 pb-10">
         <div className="flex items-center mt-5 justify-center">
-          {/* <NosotrosTitle text="CADENA DE MANDO" /> */}
           <h1 className="md:text-3xl text-2xl font-bold">CADENA DE MANDO</h1>
         </div>
         {cadenaDeMando.map((item, index) => (

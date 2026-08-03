@@ -60,7 +60,7 @@ export default function VideoPlayer() {
   return (
     <video
       ref={videoRef}
-      className="shadow-2xl md:w-full md:h-[503] h-[243] w-full"
+      className="  md:h-[503]  w-full"
       controls
       playsInline
       autoPlay

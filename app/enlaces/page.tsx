@@ -1,6 +1,12 @@
-import Image from "next/image";
-import Link from "next/link";
 import Enlaces from "@/components/enlaces";
+
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Enlaces",
+
+  description: "",
+};
 
 const enlaces = () => {
   const links = [
@@ -27,16 +33,7 @@ const enlaces = () => {
   ];
   return (
     <div className="flex gap-4 flex-col max-w-4xl mx-auto md:min-h-180  mb-10 items-center ">
-      <div className="flex flex-col items-center justify-center">
-        {/* <Image
-          src="/image/logoNegro.png"
-          alt="Logo FFAA TV"
-          width={700}
-          height={700}
-          className="object-cover md:w-100 md:h-100 w-50 h-50  "
-        /> */}
-      </div>
-      {/* <div className="flex flex-col gap-4"> */}
+      <div className="flex flex-col items-center justify-center"></div>
       <div className="flex flex-col  md:w-lg w-full justify-center  items-center gap-7">
         {links.map((item, index) => (
           <Enlaces
@@ -47,7 +44,6 @@ const enlaces = () => {
           />
         ))}
       </div>
-      {/* </div> */}
     </div>
   );
 };

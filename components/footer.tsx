@@ -30,7 +30,7 @@ const footer = () => {
     },
   ];
   return (
-    <footer className="bg-[#2d4a2d] text-white px-8 py-10 w-full">
+    <footer className="bg-[#2F3E1F] text-white px-8 py-10 w-full">
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-20 max-w-7xl mx-auto px-4 md:px-20">
         <div>
           <h3 className="text-sm font-bold uppercase tracking-widest mb-5">
@@ -76,51 +76,15 @@ const footer = () => {
               </Link>
             ))}
           </div>
-
-          {/* <Link href="#" aria-label="Facebook">
-              <Image
-                src="/image/FACEBOOK.png"
-                alt="Facebook"
-                width={30}
-                height={30}
-              />
-            </Link>
-            <Link href="#" aria-label="Instagram">
-              <Image
-                src="/image/INSTAGRAM.png"
-                alt="Instagram"
-                width={30}
-                height={30}
-              />
-            </Link>
-            <Link href="#" aria-label="TikTok">
-              <Image
-                src="/image/TIKTOK.png"
-                alt="TikTok"
-                width={30}
-                height={30}
-              />
-            </Link>
-            <Link href="#" aria-label="YouTube">
-              <Image
-                src="/image/YOUTUBE.png"
-                alt="YouTube"
-                width={30}
-                height={30}
-              />
-            </Link>
-            <Link href="#" aria-label="Twitter">
-              <Image src="/image/X.png" alt="Twitter" width={30} height={30} />
-            </Link> */}
         </div>
 
-        <div className="  flex items-center justify-center">
+        <div className="flex items-center justify-center">
           <Image
             src="/image/logofooter.png"
             alt="Logo"
             width={200}
             height={100}
-            className="md:w-[200px] md:h-[100px] w-[150px] h-[75px]"
+            className="w-37.5 h-auto md:w-50 md:h-auto"
           />
         </div>
       </div>
